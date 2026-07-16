@@ -3,3 +3,6 @@ Tie fighter
 a-wing
 Checkout bomber and add this to main branch
 bomber dev
+tie figner
+b bomber
+xx new
